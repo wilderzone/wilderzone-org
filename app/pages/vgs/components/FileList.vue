@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { vgsOptions } from '~/data/vgs';
+import { vgsOptions } from '#shared/data/vgs';
 
 const props = defineProps<{
 	cdn: string;

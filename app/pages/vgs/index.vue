@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { VGS, type VGSMatch } from '@wilderzone/vgs';
-import { vgsOptions, vgsPacks } from '~/data/vgs';
+import { vgsOptions, vgsPacks } from '#shared/data/vgs';
 import SharePreview from './assets/share-preview.webp';
 
 const seo = {

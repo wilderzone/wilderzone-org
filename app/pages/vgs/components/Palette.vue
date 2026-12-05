@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { VGSMatch } from '@wilderzone/vgs';
-import { vgsPacks } from '~/data/vgs';
+import { vgsPacks } from '#shared/data/vgs';
 
 const props = defineProps<{
 	cdn: string;

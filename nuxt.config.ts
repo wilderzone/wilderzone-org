@@ -9,7 +9,14 @@ export default defineNuxtConfig({
 		cloudflare: {
 			deployConfig: true,
 			nodeCompat: true
-		}
+		},
+
+	    prerender: {
+			routes: [
+				'/vgs/options.json',
+				'/vgs/packs.json',
+			],
+		},
 	},
 
 	content: {
