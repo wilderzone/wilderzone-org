@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import type { VGSOption } from '@wilderzone/vgs';
 import { vgsOptions } from '#shared/data/vgs';
 
 const props = defineProps<{
@@ -10,7 +11,19 @@ const emit = defineEmits<{
 	play: [string];
 }>();
 
-const lines = Object.entries(vgsOptions);
+const lines = sortLines();
+
+function sortLines(): Array<[string, VGSOption]> {
+	const entries = Object.entries(vgsOptions);
+	const categories = entries.filter(entry => entry[1].type === 'category');
+	const lines = entries.filter(entry => entry[1].type === 'line');
+	const output: Array<[string, VGSOption]> = [];
+	for (const category of categories) {
+		const items = lines.filter(([line]) => line.length === category[0].length + 1 && line.startsWith(category[0]));
+		output.push(category, ...items);
+	}
+	return output;
+}
 </script>
 
 <template>
