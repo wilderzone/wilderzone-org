@@ -55,6 +55,10 @@ const emit = defineEmits<{
 				>
 					<span>{{ option.key }}: </span>
 					<span>{{ option.name }}</span>
+					<span
+						v-if="option.type === 'category'"
+						class="category-marker"
+					>...</span>
 				</button>
 			</li>
 		</ul>
@@ -114,6 +118,10 @@ section.palette {
 
 		& span:nth-of-type(1) {
 			font-weight: bold;
+		}
+
+		& span.category-marker {
+			float: inline-end;
 		}
 	}
 }
