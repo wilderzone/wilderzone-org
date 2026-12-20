@@ -27,6 +27,14 @@ export default defineContentConfig({
 					include: 'docs/**/*.md',
 					prefix: '/docs/ta-installer',
 				},
+				{
+					repository: {
+						url: 'https://github.com/wilderzone/discord-bots',
+						branch: 'main'
+					},
+					include: 'vgs/docs/**/*.md',
+					prefix: '/docs/vgs-o-matic',
+				},
 			],
 			schema: pageSchema,
 		}),

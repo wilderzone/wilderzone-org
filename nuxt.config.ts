@@ -34,6 +34,10 @@ export default defineNuxtConfig({
 				file.body = file.body
 					.replaceAll('src="/assets/', 'src="https://raw.githubusercontent.com/wilderzone/ta-installer/main/docs/assets/')
 					.replaceAll('](/', '](/docs/ta-installer/');
+			} else if (file.id.startsWith('docs/docs/vgs-o-matic/')) {
+				file.body = file.body
+					.replaceAll('src="/assets/', 'src="https://raw.githubusercontent.com/wilderzone/discord-bots/main/vgs/docs/assets/')
+					.replaceAll('](/', '](/docs/vgs-o-matic/');
 			}
 		}
 	},
