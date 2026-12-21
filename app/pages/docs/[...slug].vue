@@ -39,9 +39,9 @@ useSeoMeta({
 main {
 	display: grid;
 	grid-template:
-		'.       nav    content .   .' 1fr
-		'.       .      tail    .   .' auto
-		/ auto   200px  min(100%, var(--content-width)) 200px auto;
+		'.       nav     content .       .' 1fr
+		'.       .       tail    .       .' auto
+		/ auto   240px   min(100%, var(--content-width)) 240px auto;
 	padding-top: var(--gap-m);
 
 	& > .content {

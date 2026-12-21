@@ -39,9 +39,7 @@ const { title, items } = useSectionNavigation(props.collection, () => props.root
 	height: fit-content;
 	padding: var(--gap-m);
 	font-size: var(--font-size-s);
-	background: var(--color-offwhite);
-	border: 1px solid var(--color-border);
-	border-radius: var(--border-radius-m);
+	border-inline-end: 1px solid var(--color-border);
 
 	& p {
 		margin: 0;
