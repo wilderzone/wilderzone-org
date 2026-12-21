@@ -12,6 +12,11 @@ function matchesPreviousYear(index: number): boolean {
 	return year(current?.date) === year(previous?.date)
 }
 
+function transitionDelay(index: number): string {
+	const delay = 0.1;
+	return `${index * delay}s`;
+}
+
 function year(date: string | undefined): number | undefined {
 	if (!date) return;
 	return new Date(date).getFullYear();
@@ -45,14 +50,14 @@ function year(date: string | undefined): number | undefined {
 			</div>
 		</nav>
 
-		<ol v-if="items.length && !error" class="news-feed">
+		<ol v-if="items.length && !error" :key="activeSort" class="news-feed">
 			<template v-for="item, index of items">
 				<div
 					v-if="!matchesPreviousYear(index)"
 					class="year-marker"
 				>{{ year(item.date) }}</div>
 
-				<li class="news-item">
+				<li class="news-item" :style="{ transitionDelay: transitionDelay(index) }">
 					<img :src="image(item.image)" alt="">
 					<h3>{{ item.title }}</h3>
 					<time datetime="">{{ item.date }}</time>
@@ -156,6 +161,12 @@ function year(date: string | undefined): number | undefined {
 	padding: var(--gap-m);
 	background: var(--color-card-metal);
 	border-radius: var(--border-radius-m);
+	opacity: 1;
+	transition: var(--transition-l) ease opacity;
+
+	@starting-style {
+		opacity: 0;
+	}
 
 	& * {
 		margin: 0;
