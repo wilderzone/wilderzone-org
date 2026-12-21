@@ -64,6 +64,7 @@ const items = computed(() => data.value?.slice(0, 2) ?? []);
 		box-sizing: border-box;
 		display: grid;
 		place-items: center;
+		margin-block-start: auto;
 		padding: var(--gap-s);
 		font-size: var(--font-size-s);
 		border-radius: var(--border-radius-s);
