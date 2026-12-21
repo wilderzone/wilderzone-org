@@ -9,7 +9,7 @@ defineProps<{
 <template>
 	<section class="history" aria-labelledby="history">
 		<h3 id="history">History</h3>
-		<output>
+		<output v-if="history.length">
 			<ol>
 				<li
 					v-for="item of history"
@@ -21,6 +21,7 @@ defineProps<{
 				</li>
 			</ol>
 		</output>
+		<p v-else class="placeholder"><i>To begin, press <kbd>V</kbd> on your keyboard or select an option.</i></p>
 	</section>
 </template>
 
@@ -29,6 +30,21 @@ section.history {
 	background: var(--color-card-metal);
 	border: 1px solid var(--color-border);
 	box-shadow: 0 0 14px -6px #0002;
+
+	& .placeholder {
+		width: 100%;
+		height: 100%;
+		margin: 0;
+		padding: var(--gap-xl);
+		color: var(--color-text-dim);
+		font-size: var(--font-size-s);
+		text-align: center;
+		text-wrap: balance;
+		text-wrap: pretty;
+		background: var(--color-background);
+		border: 1px solid var(--color-border);
+		border-radius: var(--border-radius-s);
+	}
 
 	& output {
 		width: 100%;

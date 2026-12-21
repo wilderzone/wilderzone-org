@@ -70,3 +70,12 @@ main {
 b {
 	font-weight: bold;
 }
+
+kbd {
+	padding: 0 0.6ch;
+	color: #514d48;
+	font-style: normal;
+	background: #d0cfcd;
+	border-bottom: 2px solid #a8a6a4;
+	border-radius: 3px;
+}
