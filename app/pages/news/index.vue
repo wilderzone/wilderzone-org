@@ -3,7 +3,7 @@ import { feed, image, type NewsItem } from './news';
 
 const { data, error } = await useFetch<NewsItem[]>(feed);
 const route = useRoute();
-const activeSort = computed(() => route.hash === '#oldest' ? 'oldest' : 'latest');
+const activeSort = computed(() => route.query.sort === 'oldest' ? 'oldest' : 'latest');
 const items = computed(() => data.value ? activeSort.value === 'oldest' ? [...data.value].reverse() : data.value : []);
 
 function matchesPreviousYear(index: number): boolean {
@@ -32,7 +32,7 @@ function year(date: string | undefined): number | undefined {
 		<nav class="news-navigation">
 			<div class="links">
 				<NuxtLink
-					to="#latest"
+					:to="{ query: {} }"
 					class="link"
 					:class="{ active: activeSort === 'latest' }"
 				>
@@ -40,7 +40,7 @@ function year(date: string | undefined): number | undefined {
 					Latest
 				</NuxtLink>
 				<NuxtLink
-					to="#oldest"
+					:to="{ query: { sort: 'oldest' } }"
 					class="link"
 					:class="{ active: activeSort === 'oldest' }"
 				>
