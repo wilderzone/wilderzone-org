@@ -152,6 +152,40 @@ const chartOptions = computed(() => ({
 					<h2 id="development">Development</h2>
 					<IconLink href="https://github.com/wilderzone" icon="majesticons:lightbulb-shine" external>Contribute</IconLink>
 				</div>
+				<div class="active-projects">
+					<h3 id="active-projects">Active projects</h3>
+					<ul class="contact-chips" aria-labelledby="active-projects">
+						<li>
+							<a href="https://github.com/wilderzone/wilderzone-org" target="_blank" rel="noreferrer">
+								<img src="https://raw.githubusercontent.com/wilderzone/wilderzone-org/refs/heads/main/app/assets/images/icon.svg" alt="">
+								<div class="name">Wilderzone.org</div>
+								<div class="handle">This website.</div>
+							</a>
+						</li>
+						<li>
+							<a href="https://github.com/wilderzone/ta-installer" target="_blank" rel="noreferrer">
+								<img src="https://raw.githubusercontent.com/wilderzone/ta-installer/refs/heads/main/gui/src/assets/logo.svg" alt="">
+								<div class="name">TA Installer</div>
+								<div class="handle">A simple installer for Tribes: Ascend.</div>
+							</a>
+						</li>
+						<li>
+							<a href="https://github.com/chickenbellyfin/llamagrab" target="_blank" rel="noreferrer">
+								<img src="https://raw.githubusercontent.com/chickenbellyfin/llamagrab/refs/heads/master/web/public/icon/android-chrome-192x192.png" alt="">
+								<div class="name">Llamagrab</div>
+								<div class="handle">Community servers for Tribes: Ascend.</div>
+							</a>
+						</li>
+						<li>
+							<a href="https://github.com/wilderzone/discord-bots" target="_blank" rel="noreferrer">
+								<img src="https://raw.githubusercontent.com/wilderzone/discord-bots/refs/heads/main/vgs/assets/avatar.png" alt="">
+								<div class="name">VGS-o-matic</div>
+								<div class="handle">Play VGS messages in Discord.</div>
+							</a>
+						</li>
+					</ul>
+				</div>
+				<h3>Policy</h3>
 				<p>At Wilderzone.org, we create open-source software. All software projects have their source code published<sup class="dagger">†</sup> to <a href="https://github.com/wilderzone" target="_blank" rel="noreferrer">our GitHub organization</a> under the MIT license. This makes it easy to find our projects, and means our software will always be free to use.</p>
 				<p>We take this approach because we believe:</p>
 				<ul>
@@ -218,6 +252,11 @@ section {
 			align-items: center;
 			gap: var(--gap-m);
 		}
+
+		& h3 {
+			margin: 0 0 var(--gap-s);
+			font-weight: bold;
+		}
 	}
 }
 
@@ -237,6 +276,7 @@ section {
 			/ auto auto;
 		align-items: center;
 		gap: 0 var(--gap-m);
+		max-width: 30ch;
 		padding: var(--gap-s) var(--gap-m) var(--gap-s) var(--gap-s);
 		color: var(--color-text);
 		text-decoration: none;
@@ -295,6 +335,10 @@ select[name="year"] {
 		border-radius: var(--border-radius-s);
 		background: #d9d7d4;
 	}
+}
+
+.active-projects {
+	margin-block-end: var(--gap-l);
 }
 
 .dagger {
