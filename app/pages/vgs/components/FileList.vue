@@ -30,12 +30,7 @@ function sortLines(): Array<[string, VGSOption]> {
 	<section class="files">
 		<h3>
 			<span>Voice Lines</span>
-			<IconLink
-				href="https://tribes.fandom.com/wiki/Voice_Game_System"
-				icon="ic:round-info"
-				title="About VGS"
-				external
-			/>
+			<VgsComponentsExternalLinks />
 		</h3>
 		<ul aria-label="All voice lines">
 			<template
