@@ -13,6 +13,9 @@
 		</NuxtLink>
 		<ul>
 			<li>
+				<NuxtLink to="/news">News</NuxtLink>
+			</li>
+			<li>
 				<NuxtLink to="/wiki">Wiki</NuxtLink>
 			</li>
 			<li>

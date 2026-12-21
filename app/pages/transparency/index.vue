@@ -359,6 +359,7 @@ hr {
 	color: var(--color-text-dim);
 	font-size: var(--font-size-s);
 	text-align: center;
+	text-wrap: balance;
 
 	&:first-child {
 		margin-block-start: 0;
